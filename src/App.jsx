@@ -15,6 +15,7 @@ import Comparison from './components/Comparison.jsx'
 import Limitations from './components/Limitations.jsx'
 import Faq from './components/Faq.jsx'
 import Download from './components/Download.jsx'
+import MoreApps from './components/MoreApps.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import { useTheme } from './lib/useTheme.js'
@@ -68,6 +69,7 @@ export default function App() {
         <Limitations />
         <Faq />
         <Download />
+        <MoreApps />
         <Contact />
       </main>
       <Footer />

@@ -10,6 +10,7 @@ const links = [
   { href: '#features', label: 'Features' },
   { href: '#faq', label: 'FAQ' },
   { href: '#download', label: 'Download' },
+  { href: '#apps', label: 'More apps', hl: true },
 ]
 
 export default function Header({ theme, toggleTheme, onOpenDemo }) {
@@ -67,7 +68,7 @@ export default function Header({ theme, toggleTheme, onOpenDemo }) {
           <span className="text-lg">Trust<span className="text-gradient">APK</span></span>
         </a>
 
-        <nav className="hidden lg:flex items-center gap-6 text-sm text-muted-c">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-6 text-sm text-muted-c whitespace-nowrap">
           {links.map((l) =>
             l.href === '#demo' ? (
               <button
@@ -78,7 +79,7 @@ export default function Header({ theme, toggleTheme, onOpenDemo }) {
                 {l.label}
               </button>
             ) : (
-              <a key={l.href} href={l.href} className="hover:text-base-c transition-colors">
+              <a key={l.href} href={l.href} className={`${l.hl ? 'text-brand font-medium' : ''} hover:text-base-c transition-colors`}>
                 {l.label}
               </a>
             ),
@@ -144,7 +145,7 @@ export default function Header({ theme, toggleTheme, onOpenDemo }) {
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="py-2 text-muted-c hover:text-base-c"
+                  className={`py-2 hover:text-base-c ${l.hl ? 'text-brand font-medium' : 'text-muted-c'}`}
                 >
                   {l.label}
                 </a>

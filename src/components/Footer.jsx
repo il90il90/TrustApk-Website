@@ -39,6 +39,7 @@ export default function Footer() {
               <a href="#features" className="hover:text-base-c">Features</a>
               <a href="#faq" className="hover:text-base-c">FAQ</a>
               <a href="#download" className="hover:text-base-c">Download</a>
+              <a href="#apps" className="hover:text-base-c">More apps</a>
               <a href="#contact" className="hover:text-base-c">Contact</a>
               <a href="./privacy/" className="hover:text-base-c">Privacy</a>
               <a href="./terms/" className="hover:text-base-c">Terms</a>
